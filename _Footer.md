@@ -1,0 +1,1 @@
+Better footer coming soon
