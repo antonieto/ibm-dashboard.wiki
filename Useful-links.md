@@ -4,3 +4,4 @@
 2. [Figma](https://www.figma.com/files/project/88709178?fuid=1065045247892415525)
 3. [Kanban Board](https://github.com/users/antonieto/projects/1/views/8)
 4. [Vercel Dashboard](https://vercel.com/chaires-lizzappcom/ibm-dashboard)
+5. [Meet](meet.google.com/gcc-tiut-vmd)
